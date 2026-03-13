@@ -10,6 +10,9 @@ const connection = new IORedis({
 
 export function createQueue() {
   logStructured("queue.created", { name: "ai-pr-reviews" });
+  logStructured("queue.created", { name: "ai-pr-reviews" });
+  logStructured("queue.created", { name: "ai-pr-reviews" });
+  logStructured("queue.created", { name: "ai-pr-reviews" });
 
   return new Queue("ai-pr-reviews", {
     connection,
